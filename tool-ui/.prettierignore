@@ -1,0 +1,17 @@
+# 构建产物
+dist
+dist-ssr
+*.local
+
+# 依赖
+node_modules
+pnpm-lock.yaml
+
+# TypeScript 构建信息
+*.tsbuildinfo
+.tmp
+
+# 其他
+.vscode
+.idea
+*.log

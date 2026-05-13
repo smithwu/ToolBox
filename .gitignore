@@ -1,0 +1,10 @@
+
+.vs
+publish/toolbox-test
+*.heapsnapshot
+tool-core/ToolBox.Api/Properties
+tool-core/ToolBox.Api/ConfigTemp
+tool-core/ToolBox.Api/ToolBox.Api.csproj.user
+tool-core/ToolBox.Api/bin
+tool-core/ToolBox.Api/obj
+tool-core/ToolBox.Api/wwwroot
